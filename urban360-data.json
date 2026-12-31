@@ -1,0 +1,144 @@
+[
+  {
+    "id": "FER-2026-001",
+    "title": "Casa Carvalho Calero",
+    "town": "Ferrol",
+    "zone": "Ferrol Vello",
+    "category": "Patrimonio",
+    "stage": "Financiamento previsto",
+    "confidence": "Fonte oficial",
+    "date": "2026-07-22",
+    "reference": "RD 614/2026 · BOE-A-2026-16014",
+    "amount": 40000,
+    "kind": "Subvención regulada",
+    "summary": "O real decreto regula unha axuda para a rehabilitación do inmoble. Non acredita por si só o inicio das obras, o pagamento nin o custo total.",
+    "next": "Contrastar resolución de concesión, proxecto, licitación e certificacións.",
+    "sources": [
+      [
+        "BOE · Real decreto 614/2026",
+        "https://www.boe.es/eli/es/rd/2026/07/22/614"
+      ]
+    ]
+  },
+  {
+    "id": "FER-2026-002",
+    "title": "Rexeneración do eixo Recimil–Ensanche",
+    "town": "Ferrol",
+    "zone": "Recimil · Ensanche · San Xoán",
+    "category": "Mobilidade",
+    "stage": "Adxudicación comunicada",
+    "confidence": "Pendente de expediente",
+    "date": "2026-12-30",
+    "reference": "Información de 30/12/2026",
+    "amount": null,
+    "kind": "Importe individual por contrastar",
+    "summary": "Dúas fontes xornalísticas sitúan a aprobación das adxudicacións do eixo e do tramo de Catabois na xunta local. Non se dispón do acordo íntegro.",
+    "next": "Localizar o acordo, os importes separados, a empresa adxudicataria e o prazo contractual.",
+    "sources": [
+      [
+        "Quincemil",
+        "https://www.elespanol.com/quincemil/ferrolterra/20261230/ferrol-destinara-millon-euros-renovar-carreteras-ciudad/1003744511841_0.html"
+      ],
+      [
+        "Galicia Ártabra",
+        "https://galiciaartabra.es/archivos/444375"
+      ]
+    ]
+  },
+  {
+    "id": "FER-2026-003",
+    "title": "Aglomerado da estrada de Catabois",
+    "town": "Ferrol",
+    "zone": "Catabois",
+    "category": "Mobilidade",
+    "stage": "Adxudicación comunicada",
+    "confidence": "Pendente de expediente",
+    "date": "2026-12-30",
+    "reference": "Información de 30/12/2026",
+    "amount": null,
+    "kind": "Importe individual por contrastar",
+    "summary": "Actuación anunciada entre a conexión coa FE-13 e a entrada da autovía. Non se imputa o importe conxunto das dúas actuacións a cada obra.",
+    "next": "Contrastar contrato, calendario, seguridade de tránsito e certificacións.",
+    "sources": [
+      [
+        "Galicia Ártabra",
+        "https://galiciaartabra.es/archivos/444375"
+      ],
+      [
+        "Quincemil",
+        "https://www.elespanol.com/quincemil/ferrolterra/20261230/ferrol-destinara-millon-euros-renovar-carreteras-ciudad/1003744511841_0.html"
+      ]
+    ]
+  },
+  {
+    "id": "NAR-2026-001",
+    "title": "Vestiarios do estadio de Río Seco",
+    "town": "Narón",
+    "zone": "Río Seco",
+    "category": "Equipamentos",
+    "stage": "Investimento aprobado",
+    "confidence": "Comunicado oficial",
+    "date": "2026-12-30",
+    "reference": "POS+ Adicional 2026 · pleno",
+    "amount": 836000,
+    "kind": "Orzamento do proxecto",
+    "summary": "O Concello comunica unha achega provincial de 620.000 € dentro dun proxecto de 836.000 €. Non se suman ambas cantidades.",
+    "next": "Contrastar acta, financiamento, licitación e calendario.",
+    "sources": [
+      [
+        "Concello de Narón · comunicación do pleno",
+        "https://naron.gal/sin-categoria/o-goberno-local-aprobou-no-pleno-un-investimento-do-posadicional-para-construir-novos-vestiarios-no-estadio-de-rio-seco/"
+      ]
+    ]
+  },
+  {
+    "id": "NAR-2026-002",
+    "title": "Sistema visual de seguimento das obras públicas",
+    "town": "Narón",
+    "zone": "Conxunto do concello",
+    "category": "Transparencia",
+    "stage": "Moción aprobada",
+    "confidence": "Comunicado oficial",
+    "date": "2026-12-30",
+    "reference": "Pleno municipal 30/12/2026",
+    "amount": null,
+    "kind": "Sen importe contrastado",
+    "summary": "Aprobada unha iniciativa para incorporar o seguimento visual de obras ao portal municipal de transparencia. A posta en servizo aínda non se acredita.",
+    "next": "Recuperar a acta e verificar a implantación do visor.",
+    "sources": [
+      [
+        "Concello de Narón · comunicación do pleno",
+        "https://naron.gal/sin-categoria/o-goberno-local-aprobou-no-pleno-un-investimento-do-posadicional-para-construir-novos-vestiarios-no-estadio-de-rio-seco/"
+      ],
+      [
+        "Portal de transparencia",
+        "https://transparencia.naron.gal/"
+      ]
+    ]
+  },
+  {
+    "id": "MUG-2026-001",
+    "title": "Rehabilitación do cine Zárate",
+    "town": "Mugardos",
+    "zone": "Cine Zárate",
+    "category": "Patrimonio",
+    "stage": "Convenios asinados",
+    "confidence": "Fonte oficial",
+    "date": "2026-10-20",
+    "reference": "Convenios 2026-1549 e 2026-1589",
+    "amount": null,
+    "kind": "Achegas diferenciadas; non totalizadas",
+    "summary": "Dous convenios para rehabilitar o inmoble e destinalo a biblioteca. A Xunta recolle achegas de 145.000 € no primeiro e 110.000 € no segundo; o Concello figura con 64.730,07 € no primeiro. Non se agregan sen verificar posible solapamento.",
+    "next": "Contrastar memorias, fases, orzamento total único e execución.",
+    "sources": [
+      [
+        "Xunta · Convenio 2026-1549",
+        "https://convenios.xunta.gal/consultaconvenios/busqueda-convenio/convenio/2026-1549"
+      ],
+      [
+        "Xunta · Convenio 2026-1589",
+        "https://convenios.xunta.gal/consultaconvenios/busqueda-convenio/convenio/2026-1589"
+      ]
+    ]
+  }
+]
